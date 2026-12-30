@@ -1,5 +1,15 @@
 # Thistle Bundle Manager v6 — Fly.io backend (alpha 1)
 
+## Executive Summary
+
+Fly.io Node.js and Managed Postgres backend for Thistle Tavern's Shopify bundle and pre-order allocation app, providing an embedded Admin dashboard, durable webhook job processing, pre-order SKU reconciliation, and a read-only native fixed-bundle part planner.
+
+- **Users:** Thistle Tavern inventory and e-commerce staff inside Shopify Admin.
+- **Where it runs:** Fly.io Node.js service with Managed Postgres + Shopify embedded Admin app.
+- **Status:** Alpha 1 (read/plan/reconcile only; intentionally performs no live stock mutations yet).
+
+---
+
 This is the **first deployable server release** of Thistle's previous v5 Shopify-native bundle allocator. It adds a real Fly.io Node.js service, Managed Postgres persistence, signed webhook ingestion, retriable order-sync jobs, an authenticated embedded dashboard, and a native fixed-bundle 30-item **planning** preview. It **does not** yet create or activate linked native bundle parts or automatically reserve/unreserve component cards for legacy pre-orders.
 
 ## What is working in this source
